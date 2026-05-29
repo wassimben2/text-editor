@@ -12,10 +12,12 @@ app.use(
 );
 
 const authRoutes = require("./routes/authRoutes");
+const profileRoutes = require("./routes/profileRoutes");
 
 app.use(express.json());
 
 app.use("/auth", authRoutes);
+app.use("/api/profile", profileRoutes);
 
 const PORT = 3000;
 
